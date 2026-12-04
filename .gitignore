@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+~$*.xlsx
+*.xlsx
+saida/
+arquivo-historico/
